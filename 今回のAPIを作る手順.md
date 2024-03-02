@@ -9,7 +9,7 @@ php artisan make:resource [ファイル名]
 * Usecaseを作成
 
 ## ルール
-GET → show
-POST → create
-PUT → update
-DELETE → destroy
+* GET → show
+* POST → create
+* PUT → update
+* DELETE → destroy
