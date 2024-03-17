@@ -13,3 +13,7 @@ php artisan make:resource [ファイル名]
 * POST → create
 * PUT → update
 * DELETE → destroy
+
+## gitコマンド
+他の人のプルリクエストのブランチに入る
+* git fetch origin pull/{プルリクのNo}/head:{ブランチ名}
